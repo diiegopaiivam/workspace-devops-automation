@@ -1,13 +1,13 @@
-name: Hello GitHub Actions  
+name: Hello GitHub Actions
 
-on: 
-  push: 
-    branches: 
+on:
+  push:
+    branches:
       - main
 
-jobs: 
+jobs:
   say-hello:
-  runs-on: ubuntu-latest
-  steps: 
-    - name: Exibir mensagem no log
-      run: echo "GitHub action funcionando com sucesso!"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Exibir mensagem no log
+        run: echo "✅ GitHub Actions funcionando com sucesso!"
